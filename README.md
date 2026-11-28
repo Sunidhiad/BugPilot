@@ -388,7 +388,7 @@ bugpilot/
 **Clone the repository:**
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/bugpilot.git
+git clone https://github.com/Sunidhiad/bugpilot.git
 
 cd bugpilot
 ```
@@ -624,7 +624,7 @@ Potential future development directions include:
 - Python Security Automation
 - Application Security
 
-**GitHub:** [YOUR_GITHUB_PROFILE](https://github.com/YOUR_USERNAME)
+**GitHub:** [](https://github.com/Sunidhiad)
 
 ---
 
